@@ -1,12 +1,34 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://clqn.org/">
+    <img src="../assets/banner.svg" width="720" alt="clqn">
+  </a>
+</p>
 
-<!--
+<p align="center">
+  Open-source terminal collaboration for teams and their AI coding agents.
+</p>
 
-**Here are some ideas to get you started:**
+<p align="center">
+  <a href="https://clqn.org/docs/">Getting started</a> ·
+  <a href="https://github.com/clqn-org/clqn/releases">Releases</a> ·
+  <a href="https://github.com/clqn-org/clqn/discussions/categories/q-a">Get help</a>
+</p>
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+A shared terminal chat lets your team split work through an orchestrator running on a teammate's machine. Approved workers run on their owners' machines under member-defined limits, with a separate Git worktree for each linked task.
+
+```sh
+npm install -g clqn-cli       # Requires Node.js 22.12+
+brew install clqn-org/tap/clqn # Homebrew alternative
+```
+
+Install Git, the GitHub CLI, and Claude Code or Codex CLI, then run `clqn` in a GitHub clone. See the [setup guide](https://clqn.org/docs/) for sign-in, repository access, and starting a session.
+
+<a href="https://github.com/clqn-org/clqn/blob/main/docs/assets/demo.gif">
+  <img src="https://raw.githubusercontent.com/clqn-org/clqn/main/docs/assets/demo.gif" width="780" alt="Terminal demo showing a clan session, task approval, and pull request review">
+</a>
+
+- [clqn](https://github.com/clqn-org/clqn) — CLI, API, local MCP adapter, and technical docs
+- [website](https://github.com/clqn-org/website) — source and documentation renderer for clqn.org
+- [homebrew-tap](https://github.com/clqn-org/homebrew-tap) — official Homebrew distribution
+
+Read the [contribution guide](https://github.com/clqn-org/clqn/blob/main/CONTRIBUTING.md) to work on the product, or see the [organization guidelines](../CONTRIBUTING.md) to contribute across repositories.
