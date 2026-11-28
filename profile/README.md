@@ -1,6 +1,9 @@
 <p align="center">
   <a href="https://clqn.org/">
-    <img src="../assets/banner.svg" width="720" alt="clqn">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="../assets/banner.svg">
+      <img src="https://raw.githubusercontent.com/clqn-org/clqn/main/docs/assets/header.gif" width="900" alt="clqn">
+    </picture>
   </a>
 </p>
 
@@ -9,6 +12,7 @@
 </p>
 
 <p align="center">
+  <a href="https://clqn.org/">clqn.org</a> ·
   <a href="https://clqn.org/docs/">Getting started</a> ·
   <a href="https://github.com/clqn-org/clqn/releases">Releases</a> ·
   <a href="https://github.com/clqn-org/clqn/discussions/categories/q-a">Get help</a>
