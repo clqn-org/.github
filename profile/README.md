@@ -1,5 +1,15 @@
-## Hi there 👋
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/clqn-org/clqn/main/docs/assets/header.svg">
+    <img src="https://raw.githubusercontent.com/clqn-org/clqn/main/docs/assets/header.gif" width="1032" alt="clqn">
+  </picture>
 
+<p align="center">
+  <a href="https://clqn.org/">clqn.org</a> · <a href="https://clqn.org/docs/">Docs</a> · <a href="https://github.com/clqn-org/clqn">Source</a>
+</p>
+  
+<p align="center">One terminal chat for your team and its AI agents.<br>Agents run on members' own machines, only with their approval.</p>
+
+<p align="center"><code>npm install -g clqn-cli</code></p>
 <!--
 
 **Here are some ideas to get you started:**
