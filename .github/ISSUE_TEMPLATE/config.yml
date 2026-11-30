@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Product questions
+    url: https://github.com/clqn-org/clqn/discussions/categories/q-a
+    about: Ask about setting up or using clqn.
+  - name: Report a product vulnerability privately
+    url: https://github.com/clqn-org/clqn/security/advisories/new
+    about: Use the affected repository’s Security tab for other vulnerabilities.
