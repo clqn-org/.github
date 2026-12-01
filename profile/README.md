@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="https://clqn.org/">clqn.org</a> ·
+  <a href="https://www.npmjs.com/package/clqn-cli">npm</a> ·
   <a href="https://clqn.org/docs/">Getting started</a> ·
   <a href="https://github.com/clqn-org/clqn/releases">Releases</a> ·
   <a href="https://github.com/clqn-org/clqn/discussions/categories/q-a">Get help</a>
@@ -21,8 +22,11 @@
 A shared terminal chat lets your team split work through an orchestrator running on a teammate's machine. Approved workers run on their owners' machines under member-defined limits, with a separate Git worktree for each linked task.
 
 ```sh
-npm install -g clqn-cli       # Requires Node.js 22.12+
-brew install clqn-org/tap/clqn # Homebrew alternative
+# Requires Node.js 22.12+
+npm install -g clqn-cli
+
+# Homebrew alternative
+brew install clqn-org/tap/clqn
 ```
 
 Install Git, the GitHub CLI, and Claude Code or Codex CLI, then run `clqn` in a GitHub clone. See the [setup guide](https://clqn.org/docs/) for sign-in, repository access, and starting a session.
